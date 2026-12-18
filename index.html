@@ -560,8 +560,8 @@ if(tg){tg.ready();tg.expand();try{if(tg.requestFullscreen&&!tg.isFullscreen&&/^(
 
 /* Экраны и кнопка «Назад» */
 var VIEWS=['home','portfolio','about','shoot','offer','learn','form','presets','detail','done'];
-var SEC={portfolio:'d4en3uudmcp5g00hlm1f',shoot:'d4e7c19ltra09j2fveob',learn:'d4e5hrco9ass8hvem1k3'},SEEN={};
-function secHit(v){try{if(!SEC[v]||SEEN[v]||!(tg&&tg.initData))return;SEEN[v]=1;var u='https://functions.yandexcloud.net/'+SEC[v];if(!(navigator.sendBeacon&&navigator.sendBeacon(u)))fetch(u,{method:'POST',mode:'no-cors',keepalive:true}).catch(function(){})}catch(_){}}
+var SEC={portfolio:1,shoot:1,learn:1},SEEN={};
+function secHit(v){try{if(!SEC[v]||SEEN[v]||!(tg&&tg.initData))return;SEEN[v]=1;var u='https://script.google.com/macros/s/AKfycbzH1dSXyxfRjGJsJAfABqtAFN88T7xGrTOwJ2wCMsIg6x66iT5sGYD-8Glys5nnuZ0KFg/exec?a=hit&e='+v;if(!(navigator.sendBeacon&&navigator.sendBeacon(u)))fetch(u,{method:'POST',mode:'no-cors',keepalive:true}).catch(function(){})}catch(_){}}
 function show(v){secHit(v);view=v;if(v!=='portfolio'&&typeof stopReels==='function')stopReels();VIEWS.forEach(function(i){var m=$(i);m.hidden=i!==v;m.classList.remove('first');m.classList.remove('enter');if(i===v){void m.offsetWidth;m.classList.add('enter')}});if(v!=='form')guard(false);window.scrollTo(0,0);if(tg&&tg.BackButton){if(v==='home'||v==='done'||v==='pay')tg.BackButton.hide();else tg.BackButton.show()}swipes(v==='home'||v==='done'||v==='pay')}
 var curSheet=null;
 function back(){hideKb();if(curSheet){curSheet();return}if(!$('lb').hidden){closeLb();return}if(view==='detail')ensureList(),show('presets');else if(view==='offer')show('shoot');else if(view==='form')show(from);else show('home')}
@@ -770,7 +770,7 @@ box.addEventListener('pointermove',function(e){if(drag)mv(e.clientX)});
 return X}
 function openDetail(c){var D=$('dbody');D.textContent='';var h=el('div','dhead');h.appendChild(nameRow(c,false));h.appendChild(el('p','ds',c.desc));var b=el('div','buy');b.appendChild(priceEl(c));b.appendChild(buyBtn(c));h.appendChild(b);D.appendChild(h);var BX=baBlock(D,photos(c.key));if(BX)D.appendChild(el('p','gh','Все пресеты'));var g=el('div',BX?'grid sm':'grid');photos(c.key).forEach(function(p,pi){var f=el('div');if(BX){f.onclick=function(){BX.set(pi,1)};BX.cells.push(f)}f.appendChild(img(p.img,'',p.name));f.appendChild(el('b','',p.name));f.appendChild(el('span','',p.desc));g.appendChild(f)});D.appendChild(g);if(c.key==='complete')D.appendChild(el('p','ds','Плюс 26 LUT-файлов для видео.'));var m=el('button','go','Купить '+c.name+' · '+fmt(c.price)+' ₽');m.type='button';m.onclick=function(){buy(c,m)};var fb=el('div','fbuy');fb.appendChild(m);D.appendChild(fb);show('detail');if(BX)BX.set(0,0,1)}
 /* Счётчик открытий: один пустой запрос, только внутри Telegram. Цифра — в виджете CreatorHub */
-try{if(tg&&tg.initData){var OPEN='https://functions.yandexcloud.net/d4ect2hfjt2q45qqr4tp';if(!(navigator.sendBeacon&&navigator.sendBeacon(OPEN)))fetch(OPEN,{method:'POST',mode:'no-cors',keepalive:true}).catch(function(){})}}catch(_){}
+try{if(tg&&tg.initData){var OPEN='https://script.google.com/macros/s/AKfycbzH1dSXyxfRjGJsJAfABqtAFN88T7xGrTOwJ2wCMsIg6x66iT5sGYD-8Glys5nnuZ0KFg/exec?a=hit&e=open';if(!(navigator.sendBeacon&&navigator.sendBeacon(OPEN)))fetch(OPEN,{method:'POST',mode:'no-cors',keepalive:true}).catch(function(){})}}catch(_){}
 /* Поделиться и «На экран телефона» */
 $('be').onclick=function(){hap('light');openUrl('https://www.behance.net/avanzato')};
 $('dm').onclick=function(){hap('light');var u='https://t.me/avanzato';if(tg&&tg.openTelegramLink)tg.openTelegramLink(u);else openUrl(u)};
@@ -811,7 +811,7 @@ else if(DATA&&DATA.collections){var c=null;DATA.collections.forEach(function(x){
    Приложение открывается со вшитыми данными; ответ подставляется, только если он целый.
    Описания пакетов и фото остаются вшитыми, с сайта берутся названия, цены и «Популярное». */
 (function(){
-var URL_DATA='https://functions.yandexcloud.net/d4eiclvqjpdthotp1ng9';
+var URL_DATA='https://script.google.com/macros/s/AKfycbzH1dSXyxfRjGJsJAfABqtAFN88T7xGrTOwJ2wCMsIg6x66iT5sGYD-8Glys5nnuZ0KFg/exec?a=data';
 function ok(n){return typeof n==='number'&&n>=100&&n<=2000000}
 function known(list,name){for(var i=0;i<list.length;i++)if(list[i][0]===name)return list[i];return null}
 function mergeCity(cityName,src){
