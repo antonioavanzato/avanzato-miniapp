@@ -721,7 +721,7 @@ $('datePick').onclick=function(){setPick(true);try{$('date').showPicker()}catch(
 $('date').addEventListener('input',syncDate);$('date').addEventListener('change',syncDate);
 
 /* Заявка уходит сообщением в личный чат: имя, телефон и ник приложение не спрашивает и никуда не отправляет (15.12.2026) */
-var lastText='';
+var lastText='',SRC='Заявка из приложения Avanzato\n\n';function fromApp(t){return t.indexOf(SRC)===0?t:SRC+t}
 /* Запасной путь: не каждый Telegram вставляет текст в поле чата, поэтому он ещё и копируется, и виден на экране */
 function copyOld(t){var a=el('textarea');a.value=t;a.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';document.body.appendChild(a);a.select();try{a.setSelectionRange(0,t.length)}catch(_){}var ok=false;try{ok=document.execCommand('copy')}catch(_){}a.remove();return ok}
 function copied(ok){$('copyMsg').textContent=ok?'Текст скопирован':'Скопировать текст'}
@@ -737,14 +737,14 @@ function askWrite(cb){var end=false,go=function(){if(!end){end=true;cb()}};var u
 if(u.allows_write_to_pm||!tg.requestWriteAccess||!tg.isVersionAtLeast('6.9')){go();return}try{tg.requestWriteAccess(go);setTimeout(go,30000)}catch(_){go()}}
 function submitOrder(text,btn){if(sending)return;if(!(tg&&tg.initData)){openChat(text);return}
 sending=true;var t=btn?btn.textContent:'';if(btn){btn.textContent='Отправляем…';btn.classList.add('busy')}
-askWrite(function(){postOrder(text,function(r){sending=false;if(btn){btn.textContent=t;btn.classList.remove('busy')}lastText=text;
+askWrite(function(){postOrder(text,function(r){sending=false;if(btn){btn.textContent=t;btn.classList.remove('busy')}lastText=fromApp(text);
 if(r&&r.ok){wasSent=true;ridFor='';var nick=((tg.initDataUnsafe&&tg.initDataUnsafe.user)||{}).username;
 doneText('Заявка отправлена',nick?(r.conf?'Я получил её и скоро напишу вам. Подтверждение уже в чате с ботом.':'Я получил её и скоро напишу вам в Telegram.'):'Я получил её. У вас в Telegram нет ника, поэтому лучше напишите мне первым: так я точно смогу ответить.',!!nick);
 if(!nick){copied(false)}try{tg.HapticFeedback.notificationOccurred('success')}catch(_){}}
 else{wasSent=false;copied(false);hap('err');doneText('Не удалось отправить',(r?'Заявка не дошла. ':'Нет подтверждения, что заявка дошла. ')+'Откройте чат со мной и нажмите там «Отправить». Если поле в чате пустое, вставьте текст: его можно скопировать ниже. Код: '+(r?r.e||'?':'net'))}
 show('done')})})}
 
-function openChat(text){lastText=text;doneText('Остался один шаг','Заявка ещё не отправлена. Откройте чат со мной и нажмите «Отправить». Если поле в чате пустое, вставьте текст.');copyText(text);var u='https://t.me/avanzato?text='+encodeURIComponent(text);if(tg&&tg.openTelegramLink)tg.openTelegramLink(u);else openUrl(u);show('done')}
+function openChat(text){text=fromApp(text);lastText=text;doneText('Остался один шаг','Заявка ещё не отправлена. Откройте чат со мной и нажмите «Отправить». Если поле в чате пустое, вставьте текст.');copyText(text);var u='https://t.me/avanzato?text='+encodeURIComponent(text);if(tg&&tg.openTelegramLink)tg.openTelegramLink(u);else openUrl(u);show('done')}
 /* Старые версии хранили на устройстве черновик с телефоном и последний заказ — стираем */
 try{localStorage.removeItem('form_draft');localStorage.removeItem('last_order')}catch(_){}
 try{if(tg&&tg.CloudStorage&&tg.isVersionAtLeast&&tg.isVersionAtLeast('6.9'))tg.CloudStorage.removeItem('last_order')}catch(_){}
