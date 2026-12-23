@@ -809,6 +809,9 @@ box.addEventListener('pointerdown',function(e){drag=true;try{box.setPointerCaptu
 box.addEventListener('pointermove',function(e){if(drag)mv(e.clientX)});
 ['pointerup','pointercancel','lostpointercapture'].forEach(function(n){box.addEventListener(n,function(){drag=false})});
 return X}
+/* MALDIVES: нет в общем списке, открывается только из мини-приложения ALGA (?startapp=maldives). Цена — ещё в скрипте бота и в ALGA */
+var HIDDEN=[{"key":"maldives","name":"MALDIVES","em":"5 + 5 LUT","desc":"Авторские пресеты и LUT в цвете Мальдив: океан, песок и подводные кадры. Для фото и видео.","price":"3000","oldPrice":null,"img":"p/mv/cover.jpg","featured":false}];if(DATA&&DATA.presets)DATA.presets.maldives=[{"name":"Maldives 01","desc":"","img":"p/mv/1.jpg"},{"name":"Maldives 02","desc":"","img":"p/mv/2.jpg"},{"name":"Maldives 03","desc":"","img":"p/mv/3.jpg"},{"name":"Maldives 04","desc":"","img":"p/mv/4.jpg"},{"name":"Maldives 05","desc":"Подводные кадры","img":"p/mv/5.jpg"}];
+(function(b){for(var k in b)BA[k]=b[k]})({"Maldives 01":["https://i.wfolio.ru/x/M0TW1VVy9nTX_u4uJBdgzMXf9JQ-GjJO/EJb0qfhRgFMk9CfJAlaliOtacdbF5Loa/zEMlVmPPsJxvUexs1A0Ay81A9OGSKBgq/dxkT0mphOCDwHg5DqDlMKp5thnoWQl1D/35sasfgflvgHltigTSYTg4qogSW4LcuZ/5gVBw2H-VHc.png","https://i.wfolio.ru/x/M0TW1VVy9nTX_u4uJBdgzMXf9JQ-GjJO/EJb0qfhRgFMk9CfJAlaliOtacdbF5Loa/zEMlVmPPsJxvUexs1A0Ay81A9OGSKBgq/dxkT0mphOCBJnsRTYjrWs82nFe1c6OBN/HEtrlR9e31EQJwIoR22j-pEvlBK7P9Nk/yNeo-v_dSaI.jpg"],"Maldives 02":["https://i.wfolio.ru/x/H3tN6FfMGCwip6JKftktqc4wH4Z3YNmt/jSAfa37tdk1WecbqS2yY9HkiwAUuumVp/2KBuFJFz6CtNj1i2oC-dre98AMcXOQmG/kKXK5nccVWDKrlRxebAVA3W_2uM1sedh/2XMgrNZJW7o6YX6TGZMIEsinyFgE2xTW/73QT2WzSKH9pO1nZa9x80tEliCBcNtb6.jpg","https://i.wfolio.ru/x/H3tN6FfMGCwip6JKftktqc4wH4Z3YNmt/jSAfa37tdk1WecbqS2yY9HkiwAUuumVp/2KBuFJFz6CtNj1i2oC-dre98AMcXOQmG/kKXK5nccVWDDBZr9nUuHOnVJCLMbqjmB/arNhWYX3VH7ciuwKUNrGcWcuzRjwxvof/s2HnEG0APKHGidM8ySyLAHiUCAXX0Jpl.jpg"],"Maldives 03":["https://i.wfolio.ru/x/M0TW1VVy9nTX_u4uJBdgzMXf9JQ-GjJO/EJb0qfhRgFMk9CfJAlaliOtacdbF5Loa/zEMlVmPPsJxvUexs1A0Ay81A9OGSKBgq/dxkT0mphOCBArpqEpoo_t5uYXbx6M2DT/HG-k2frB40jbrbHGZ3oDxSqJtH0Ujwra/tV23698jGck.png","https://i.wfolio.ru/x/M0TW1VVy9nTX_u4uJBdgzMXf9JQ-GjJO/EJb0qfhRgFMk9CfJAlaliOtacdbF5Loa/zEMlVmPPsJxvUexs1A0Ay81A9OGSKBgq/dxkT0mphOCBqsFldaQuRGr7FAUONRwY-/Q5MwGEXUTYJb-LTE8xTXK-FQacZGEhSv/HPxS6uEneBk.jpg"],"Maldives 04":["https://i.wfolio.ru/x/QrsOzuj7juCJUqZLDVCErNarfW9ccFAm/KOptHPUgfMdgj9Fyo3EzVqp6Oc0eb881/DTiGXU2al1Rjdd1vpgfLi5dgcK2bJysf/ALH0ZNUSuwv7mUfYXDmgd6OMZW86rtdl/uOpPDLAq6E_qhWjj8OY8UXiYb8zVQ4sA/LQ8lhSdj57EK3bIVPsLFc-BXOwCZxJ0v.jpg","https://i.wfolio.ru/x/QrsOzuj7juCJUqZLDVCErNarfW9ccFAm/KOptHPUgfMdgj9Fyo3EzVqp6Oc0eb881/DTiGXU2al1Rjdd1vpgfLi5dgcK2bJysf/ALH0ZNUSuwsiZArSDiIR9SrlO-cUehRj/IBE_foNYZz6aZ_N0rVPwMM-aLwqkjcRj/3g8NakJx8cG6hkhJSkXmFDK-3wYdUuhA.jpg"],"Maldives 05":["https://i.wfolio.ru/x/Vq11DAt00uS_uPm9VM5CMNxz3ofIWRmQ/jpYIBJmotu07CZSroRWh9gN3HkusT4yD/4RYscqot73oIvF_k8ZDcZqrIc1qU9mV1/3zXp-aiPuZaFdr2tWcu8wkk0N_ioM8Db/LhGyyhYZOLrXpY-ISNK7T7cfvUckZA1V/hxhbF69c1YhDoG_IOUen6b9b-z7Fppkq.jpg","https://i.wfolio.ru/x/Vq11DAt00uS_uPm9VM5CMNxz3ofIWRmQ/jpYIBJmotu07CZSroRWh9gN3HkusT4yD/4RYscqot73oIvF_k8ZDcZqrIc1qU9mV1/3zXp-aiPuZbvtdcN4H8GG4JBzl8YO83U/g78cB-eTc3lhm9PoVCtg4JPeP4yKweIS/7PWB7Z2e655oTd0hY6LA1YDvE8apPoBi.jpg"]});
 var detC=null;function detHead(c){var h=el('div','dhead');h.appendChild(nameRow(c,false));h.appendChild(el('p','ds',c.desc));var b=el('div','buy');b.appendChild(priceEl(c));b.appendChild(buyBtn(c));h.appendChild(b);return h}
 /* Свежие подпись и цена с сайта пришли, когда карточка уже открыта */
 function refreshDetail(){if(view!=='detail'||!detC||sending)return;var D=$('dbody'),h=D.querySelector('.dhead'),m=D.querySelector('.fbuy .go');if(h)D.replaceChild(detHead(detC),h);if(m)m.textContent='Купить '+detC.name+' · '+fmt(detC.price)+' ₽'}
@@ -838,7 +841,7 @@ function buy(c,btn){sheet(c,function(ok){if(ok){wasSent=false;submitOrder('Зд�
 if(!(DATA&&DATA.collections))document.querySelector('[data-go="presets"]').hidden=true;
 
 /* Ссылки сразу на раздел: t.me/avanzato_bot?startapp=<раздел>.
-   portfolio, about, shoot, learn, site, presets, street, film, complete, offer; zapis и всё прочее — главный экран */
+   portfolio, about, shoot, learn, site, presets, street, film, complete, maldives, offer; zapis и всё прочее — главный экран */
 (function(){var sp='';try{sp=String((tg&&tg.initDataUnsafe&&tg.initDataUnsafe.start_param)||new URLSearchParams(location.search).get('tgWebAppStartParam')||'').toLowerCase()}catch(_){}
 if(!sp||sp==='zapis')return;var hm=$('home');
 function go(f){hm.classList.remove('first');f()}
@@ -849,7 +852,7 @@ else if(sp==='offer')go(function(){renderShoot();show('offer')});
 else if(sp==='learn')go(function(){renderLearn();show('learn')});
 else if(sp==='site')go(function(){openForm('Сайт','','home')});
 else if(sp==='presets')go(function(){ensureList();show('presets')});
-else if(DATA&&DATA.collections){var c=null;DATA.collections.forEach(function(x){if(x.key===sp)c=x});if(c)go(function(){ensureList();openDetail(c)})}})();
+else if(DATA&&DATA.collections){var c=null;DATA.collections.concat(HIDDEN).forEach(function(x){if(x.key===sp)c=x});if(c)go(function(){ensureList();openDetail(c)})}})();
 
 /* Свежие цены и пресеты с сайта (функция avz-miniapp-data читает /price, /tutorial, /presets).
    Приложение открывается со вшитыми данными; ответ подставляется, только если он целый.
