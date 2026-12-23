@@ -211,6 +211,7 @@ html.dark .sc.pop{--h:rgba(19,19,20,.55);--ln:rgba(19,19,20,.16)}
 .done h1{font-weight:100;font-size:40px;line-height:1;letter-spacing:-.045em;margin:18px 0 10px}
 .done p{color:var(--g);margin-bottom:22px}
 .agr{margin:14px 0 0;font-size:12px;line-height:1.45;color:var(--g);text-align:center}.go.busy{opacity:.55;pointer-events:none}.done p.agr{margin-bottom:0}
+.shc .agr{margin:16px 0 6px}
 .dmsg{margin:0 0 22px;padding:16px 18px;border:1px solid var(--l);border-radius:14px;text-align:left;font:inherit;font-size:15px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;-webkit-user-select:text;user-select:text}
 [hidden]{display:none!important}
 html,body{overflow-x:clip}
@@ -823,7 +824,7 @@ $('share').onclick=function(){hap('light');try{if(tg&&tg.switchInlineQuery&&tg.i
 function pinState(st){var b=$('pin');if(st==='unsupported'||st==='unknown'||!st){b.hidden=true;return}b.hidden=false;if(st==='added'){b.classList.add('ok');b.querySelector('span').innerHTML='На экране<small>уже добавлено ✓</small>';b.onclick=null}}
 try{if(tg&&tg.isVersionAtLeast&&tg.isVersionAtLeast('8.0')&&tg.addToHomeScreen){tg.checkHomeScreenStatus(function(st){pinState(st)});$('pin').onclick=function(){hap('light');tg.addToHomeScreen()};tg.onEvent('homeScreenAdded',function(){pinState('added');hap('medium')})}}catch(_){}
 function sheet(c,cb){var w=el('div','sh'),k=el('div','shc');w.appendChild(k);
-k.innerHTML='<div class="shg"></div><div class="shi"><img alt=""><div><b></b><small></small></div></div><div class="shp"><span>К оплате</span><b></b></div><p class="shn">Заявка придёт мне в Telegram. Напишу вам и пришлю реквизиты, а после оплаты — ссылку на пресеты.</p><p class="agr">Нажимая кнопку, вы соглашаетесь передать мне имя и ник в Telegram, чтобы я мог ответить.</p><button type="button" class="go">Отправить заявку →</button><button type="button" class="shx">Отмена</button>';
+k.innerHTML='<div class="shg"></div><div class="shi"><img alt=""><div><b></b><small></small></div></div><div class="shp"><span>К оплате</span><b></b></div><p class="shn">Заявка придёт мне в Telegram. Напишу вам и пришлю реквизиты, а после оплаты — ссылку на пресеты.</p><button type="button" class="go">Отправить заявку →</button><p class="agr">Нажимая кнопку, вы соглашаетесь передать мне имя и ник в Telegram, чтобы я мог ответить.</p><button type="button" class="shx">Отмена</button>';
 k.querySelector('img').src=c.img;k.querySelector('.shi b').textContent=c.name;k.querySelector('.shi small').textContent=c.em||'';k.querySelector('.shp b').textContent=fmt(c.price)+' ₽';
 var done=false;function close(ok){if(done)return;done=true;curSheet=null;swipes(true);w.classList.remove('in');document.body.style.overflow='';setTimeout(function(){w.remove()},300);cb(ok)}
 k.querySelector('.go').onclick=function(){if(tg&&tg.HapticFeedback)tg.HapticFeedback.notificationOccurred('success');close(true)};k.querySelector('.shx').onclick=function(){close(false)};w.onclick=function(e){if(e.target===w)close(false)};
