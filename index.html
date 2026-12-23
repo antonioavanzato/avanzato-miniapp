@@ -354,6 +354,8 @@ main.enter{animation:scr .32s cubic-bezier(.2,.8,.2,1) both}
 .psum small{display:block;font-size:11px;line-height:15px;opacity:.55}
 .ban{--st:calc(var(--tg-safe-area-inset-top,0px) + var(--tg-content-safe-area-inset-top,0px));position:relative;height:calc(470px + var(--st));margin:calc(-18px - var(--st)) -22px -240px;overflow:hidden;pointer-events:none}
 .ban img{display:block;width:100%;height:calc(100% + 36px);margin-top:-36px;object-fit:cover;object-position:50% 22%;opacity:0;transform:scale(1.07);transition:opacity 1.4s ease,transform 3s cubic-bezier(.2,.7,.2,1);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 42%,rgba(0,0,0,.86) 54%,rgba(0,0,0,.62) 65%,rgba(0,0,0,.36) 76%,rgba(0,0,0,.16) 86%,rgba(0,0,0,.05) 94%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 42%,rgba(0,0,0,.86) 54%,rgba(0,0,0,.62) 65%,rgba(0,0,0,.36) 76%,rgba(0,0,0,.16) 86%,rgba(0,0,0,.05) 94%,transparent 100%)}
+/* портрет владельца: свитер чёрный, поэтому кадр гаснет раньше, до надписи */
+.ban img{object-position:50% 0;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 40%,rgba(0,0,0,.82) 46%,rgba(0,0,0,.42) 52%,rgba(0,0,0,.2) 58%,rgba(0,0,0,.1) 68%,rgba(0,0,0,.04) 80%,transparent 92%);mask-image:linear-gradient(to bottom,#000 0%,#000 40%,rgba(0,0,0,.82) 46%,rgba(0,0,0,.42) 52%,rgba(0,0,0,.2) 58%,rgba(0,0,0,.1) 68%,rgba(0,0,0,.04) 80%,transparent 92%)}
 .ban img.ok{opacity:1;transform:none}
 #home>.hello,#home>.hsub{position:relative;z-index:1}
 @media (prefers-reduced-motion:reduce){.ban img{transition:opacity .4s;transform:none}}
@@ -442,7 +444,7 @@ main.enter>.rv,.rv{animation:none!important}
 <body>
 <div id="intro"><div class="iw"><b></b></div></div>
 <main id="home" class="first">
-  <div class="ban" aria-hidden="true"><img src="p/hero.jpg" alt="" fetchpriority="high" decoding="async" onload="this.classList.add('ok')"></div>
+  <div class="ban" aria-hidden="true"><img src="p/hero-me.jpg" alt="" fetchpriority="high" decoding="async" onload="this.classList.add('ok')"></div>
   <h1 class="hello">Антон <span class="lg" role="img" aria-label="Аванзато"></span></h1>
   <p class="hsub">Фотограф · Казань · Москва</p>
 
