@@ -344,6 +344,7 @@ main.enter{animation:scr .32s cubic-bezier(.2,.8,.2,1) both}
 .ps{flex:none;display:flex;align-items:center;border:1px solid var(--l);border-radius:99px;background:var(--f)}
 .ps button{display:flex;align-items:center;justify-content:center;width:44px;height:42px;padding:0;font-size:20px;line-height:1;color:var(--k);text-align:center}.ps button:disabled{opacity:.3}
 .ps output{min-width:30px;text-align:center;font-size:16px;line-height:42px;font-variant-numeric:tabular-nums}
+#lbody .n{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}#lbody .badge{margin-left:0}
 .vsw{display:flex;align-items:center;gap:14px;width:100%;text-align:left}.vsw span{flex:1;min-width:0}.vsw b{display:block;font-weight:400;font-size:17px}.vsw small{display:block;margin-top:3px;font-size:13px;line-height:1.35;color:var(--g)}.vsw em{font-style:normal;font-size:15px;white-space:nowrap}
 .vsw i{position:relative;flex:none;width:50px;height:30px;border:1px solid var(--k);border-radius:99px;transition:background .25s}.vsw i::after{content:"";position:absolute;left:4px;top:4px;width:20px;height:20px;border-radius:50%;background:var(--k);transition:transform .25s cubic-bezier(.2,.7,.2,1),background .25s}
 .vsw[aria-checked="true"] i{background:var(--k)}.vsw[aria-checked="true"] i::after{transform:translateX(20px);background:var(--r)}
@@ -456,7 +457,7 @@ main.enter>.rv,.rv{animation:none!important}
   <button type="button" class="hm" data-go="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span><b>Обо мне</b><small>Познакомиться заочно</small></span></button>
   <button type="button" class="hm" data-go="portfolio"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="m21 16-5-5-9 9"/></svg><span><b>Портфолио</b><small>Посмотреть работы</small></span></button>
   <button type="button" class="hm" data-go="shoot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.6"/></svg><span><b>Съёмка</b><small>Фото и видео · 2 города</small></span></button>
-  <button type="button" class="hm" data-go="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v5c1.6 1.6 3.4 2.4 5.5 2.4s3.9-.8 5.5-2.4v-5M21.5 9v5"/></svg><span><b>Обучение</b><small>Личный интенсив или курс</small></span></button>
+  <button type="button" class="hm" data-go="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v5c1.6 1.6 3.4 2.4 5.5 2.4s3.9-.8 5.5-2.4v-5M21.5 9v5"/></svg><span><b>Обучение</b><small>Персональный интенсив или курс</small></span></button>
   <button type="button" class="hm" data-go="site"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M6.5 6.5h.01M9 6.5h.01"/></svg><span><b>Сайт</b><small>Разработка под ключ</small></span></button>
   <button type="button" class="hm" data-go="presets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span><b>Пресеты</b><small>STREET · FILM · COMPLETE</small></span></button>
   </div>
@@ -523,10 +524,10 @@ main.enter>.rv,.rv{animation:none!important}
     <figure class="lf"><img src="p/learn.jpg" alt="Урок курса: финальный стиль и экспорт в Photoshop" loading="lazy"><figcaption>Так выглядит урок в личном кабинете курса</figcaption></figure>
     <div class="lx">
       <div><span class="b">Лично со мной</span><h3>Интенсив тет-а-тет</h3><p>6 часов живой работы один на один, онлайн или офлайн. Разбираем на ваших кадрах маски и локальную коррекцию, цвет и проявку в Camera RAW, профессиональную ретушь.</p><ul><li>Время делим как удобно: 3×2 часа или 6×1 час</li><li>Месяц поддержки после интенсива</li></ul></div>
-      <div><span class="b">Самостоятельно</span><h3>Курс из 9 модулей</h3><p>Видеоуроки и задания на ваших файлах: путь от RAW до финального стиля, от простого к сложному, в своём темпе.</p><ul><li>Доступ навсегда и будущие обновления</li><li>Старт сразу после оплаты</li><li>Доп-модуль DaVinci Resolve 21 Photo Edit — обработка без подписки Adobe</li></ul></div>
+      <div><span class="b">Самостоятельно</span><h3>Курс из 9 модулей</h3><p>Видеоуроки и задания на ваших файлах: путь от RAW до финального стиля, от простого к сложному, в своём темпе.</p><ul><li>Доступ навсегда и будущие обновления</li><li>Старт сразу после оплаты</li><li>По желанию доп-модуль DaVinci Resolve 21 Photo Edit — обработка без подписки Adobe</li></ul></div>
     </div>
     <span class="b">Программа курса</span>
-    <div class="in-t"><span>1 · Отбор и сортировка</span><span>2 · Логика обработки</span><span>3 · Проявка RAW</span><span>4 · Базовый цвет</span><span>5 · Маски</span><span>6 · Ретушь в Photoshop</span><span>7 · Пластика</span><span>8 · Финальный стиль</span><span>★ Бонусные модули</span></div>
+    <div class="in-t"><span>00 · Отбор и сортировка</span><span>01 · Логика обработки</span><span>02 · Проявка RAW</span><span>03 · Базовый цвет</span><span>04 · Маски</span><span>05 · Ретушь в Photoshop</span><span>06 · Пластика</span><span>07 · Финальный стиль</span><span>★ Бонусные модули</span></div>
     <button type="button" class="in-m" data-u="https://avanzato.ru/tutorial">Программа курса →</button>
   </section>
   <div id="lbody"></div>
@@ -540,7 +541,7 @@ main.enter>.rv,.rv{animation:none!important}
     <p class="ab-l">Делаю сайт целиком: дизайн, тексты, фото, SEO и домен. А если нужно больше — CRM-систему: заявки, клиенты и уведомления в Telegram в одном месте.</p>
     <div class="ab-st"><div><b>от 55 000 ₽</b><span>Лендинг · 5–10 дней</span></div><div><b>от 75 000 ₽</b><span>Многостраничный · 2–4 недели</span></div></div>
     <div class="in-t"><span>Дизайн</span><span>Адаптив</span><span>SEO</span><span>Домен</span><span>Заявки в Telegram</span><span>CRM и админка</span></div>
-    <button type="button" class="in-m" data-u="https://avanzato.ru/website-development">9 проектов в работе — смотреть →</button>
+    <button type="button" class="in-m" data-u="https://antonioavanzato.github.io/portfolio.html">Смотреть проекты →</button>
   </section>
   <section class="pcw" id="calcF" hidden>
     <span class="b">Калькулятор</span>
@@ -554,7 +555,8 @@ main.enter>.rv,.rv{animation:none!important}
     <div class="psum"><span class="b">Ваш проект</span><ul id="pcL"></ul><div class="ptot"><span>Итого</span><b id="pcT"></b></div><small>Точная сумма после брифа. Домен и хостинг оплачиваются отдельно.</small></div>
   </section>
   <div class="pk" id="pk" hidden><div><span class="b" id="pkLabel">Выбрано</span><b id="pkText"></b></div><button type="button" class="back">Изменить</button></div>
-  <section class="f first" id="vidF" hidden><button type="button" class="vsw" id="vid" role="switch" aria-checked="false"><span><b>Добавить видео</b><small>Параллельно с фото, монтаж и цвет</small></span><em id="vidP"></em><i aria-hidden="true"></i></button></section>
+  <section class="f first" id="modeF" hidden><span class="b">Как заниматься</span><div class="c" id="modes"></div></section>
+  <section class="f first" id="vidF" hidden><button type="button" class="vsw" id="vid" role="switch" aria-checked="false"><span><b id="vidN">Добавить видео</b><small id="vidD">Параллельно с фото, монтаж и цвет</small></span><em id="vidP"></em><i aria-hidden="true"></i></button></section>
   <section class="f first" id="cityF"><span class="b">Город</span><div class="c" id="cities"></div></section>
   <section class="f" id="dateF"><span class="b">Дата</span>
     <div class="c"><button type="button" id="dateTalk" class="on">Обсудим</button><button type="button" id="datePick">Выбрать дату</button></div>
@@ -587,7 +589,7 @@ var CITIES=['Казань','Москва','Другой'];
 /* Цены со страниц avanzato.ru/price и /tutorial. В сообщение уходят название и цена выбранного пакета */
 var PRICES={'Казань':{note:'',groups:[{t:'Фотосъёмка',items:[['Standart','14 900','До 1 часа · 10 фото · 1–2 дня'],['Optimum','19 900','2–3 часа · 15 фото · 2–3 дня',1],['Premium','32 000','3–4 часа · 25 фото · 2–3 дня']],foot:'Доп. фото — 1 000 ₽'},{t:'Видео',items:[['Видео к фотосессии','+6 000','Параллельно с фото · ролик до 1 мин'],['Optimum Video','18 900','Съёмка, монтаж, цвет · Reels']]}]},
 'Москва':{note:'Перелёт и проживание уже включены в цену',groups:[{t:'Фотосъёмка',items:[['Optimum','54 900','2–3 часа · 25 фото · 2–3 дня',1],['Premium','98 000','3–4 часа · 50 фото · 3–5 дней']],foot:'Доп. фото — 1 500 ₽'},{t:'Видео',items:[['Видео к фотосессии','+11 000','Параллельно с фото · монтаж и цвет'],['Optimum Video','42 000','Съёмка и монтаж · всё включено']]}]}};
-var LEARN=[['Личный интенсив','55 000','6 часов тет-а-тет · онлайн или офлайн · месяц поддержки',1,''],['Модульный курс','29 900','9 модулей · свой темп · доступ навсегда',0,'49 900'],['DaVinci Resolve 21 Photo Edit','6 990','Доп-модуль к курсу · около 1,5 часа',0,'']];
+var LEARN=[['Персональный интенсив','55 000','6 часов тет-а-тет · онлайн или офлайн · месяц поддержки',1,''],['Модульный курс','29 900','9 модулей · свой темп · доступ навсегда',0,'49 900'],['DaVinci Resolve 21 Photo Edit','6 990','По желанию, добавляется в заявке · около 1,5 часа',0,'']];
 var tg=window.Telegram&&Telegram.WebApp;
 var $=function(i){return document.getElementById(i)};
 var kind='',choice='',city=CITIES[0],pcity='Казань',from='home',pick=false,view='home';
@@ -671,8 +673,10 @@ function scCarousel(L,w){try{var pad=parseFloat(getComputedStyle($('shoot')).pad
 function shootCard(it,i,onPick){var c=el('div','sc'+(it[3]?' pop':'')),t=el('div','sc-t');var im=SC_IMG[it[0]];if(im){var iw=el('div','sc-im'),ig=el('img');ig.alt='';ig.loading='lazy';ig.decoding='async';ig.src='p/gal/'+im[0]+'.jpg';ig.style.objectPosition=im[1];ig.onload=function(){ig.classList.add('ok')};iw.appendChild(ig);c.appendChild(iw)}t.appendChild(el('span','sc-i',('0'+(i+1)).slice(-2)));if(it[3])t.appendChild(el('span','badge','Популярное'));c.appendChild(t);c.appendChild(el('div','sc-n',it[0]));var p=el('div','sc-p',it[1]);p.appendChild(el('small','','₽'));c.appendChild(p);var d=String(it[2]||'').split(' · '),m=d.length===3&&/фото/.test(d[1]);if(m){var g=el('div','sc-s');[[d[0],'время'],[d[1].replace(/\s*фото/,''),'фото'],[d[2],'срок']].forEach(function(x){var q=el('div');q.appendChild(el('b','',x[0]));q.appendChild(el('i','',x[1]));g.appendChild(q)});c.appendChild(g)}else c.appendChild(el('div','sc-d',d.join(' · ')));var b=el('button','sc-b','Выбрать '+it[0]);b.type='button';b.onclick=function(){hap('sel');onPick()};c.appendChild(b);return c}
 $('ofb').onclick=function(){show('offer')};$('shootAny').onclick=function(){openForm('Съёмка','','shoot')};
 
-/* Обучение */
-function renderLearn(){var B=$('lbody');B.textContent='';var w=el('section','pg');w.appendChild(el('span','b','Форматы обучения'));LEARN.forEach(function(it){w.appendChild(priceRow(it[0],it[1],it[2],it[3],it[4],function(){openForm('Обучение',it[0],'learn',it[1])}))});B.appendChild(w)}
+/* Обучение. DaVinci — дополнение по желанию: отдельно не заказывается, включается в заявке, как на avanzato.ru/tutorial (27.12.2026) */
+var DV='DaVinci Resolve 21 Photo Edit',LIVE='Персональный интенсив',mode='онлайн';
+['онлайн','офлайн'].forEach(function(x){var b=el('button',x===mode?'on':'',x);b.type='button';b.onclick=function(){hap('sel');mode=x;Array.prototype.forEach.call($('modes').children,function(n){n.className=n.textContent===mode?'on':''})};$('modes').appendChild(b)});
+function renderLearn(){var B=$('lbody');B.textContent='';var w=el('section','pg');w.appendChild(el('span','b','Форматы обучения'));LEARN.forEach(function(it){var dv=it[0]===DV,row=priceRow(it[0],(dv?'+':'')+it[1],it[2],it[3],it[4],function(){openForm('Обучение',it[0],'learn',it[1])});if(dv)row.querySelector('.ch').remove();w.appendChild(row)});B.appendChild(w)}
 $('learnAny').onclick=function(){openForm('Обучение','','learn')};
 
 /* Общая форма с реквизитами */
@@ -699,10 +703,11 @@ var cost='',vid=false;
 var ADD='Видео к фотосессии';
 function dig(v){return parseInt(String(v||'').replace(/\D/g,''),10)||0}
 function photoGroup(){return (PRICES[pcity].groups||[]).filter(function(g){return g.t==='Фотосъёмка'})[0]}
-function addonPrice(){if(kind!=='Съёмка'||!choice)return 0;var n=choice.replace(/ · (Казань|Москва)$/,''),p=photoGroup(),a=0;
+function addonPrice(){if(kind==='Обучение'&&choice){var dv=LEARN.filter(function(i){return i[0]===DV})[0];return dv?dig(dv[1]):0}
+if(kind!=='Съёмка'||!choice)return 0;var n=choice.replace(/ · (Казань|Москва)$/,''),p=photoGroup(),a=0;
 if(!p||!p.items.some(function(i){return i[0]===n}))return 0;
 PRICES[pcity].groups.forEach(function(g){g.items.forEach(function(i){if(i[0]===ADD)a=dig(i[1])})});return a}
-function vidSync(){var a=addonPrice();if(!a)vid=false;$('vidF').hidden=!a;$('vidP').textContent=a?'+'+scFmt(a)+' ₽':'';$('vid').setAttribute('aria-checked',String(vid));
+function vidSync(){var a=addonPrice(),lr=kind==='Обучение';$('vidN').textContent=lr?DV:'Добавить видео';$('vidD').textContent=lr?'По желанию: обработка фото без подписки Adobe':'Параллельно с фото, монтаж и цвет';if(!a)vid=false;$('vidF').hidden=!a;$('vidP').textContent=a?'+'+scFmt(a)+' ₽':'';$('vid').setAttribute('aria-checked',String(vid));
 $('sumF').hidden=!vid;if(vid)$('sumT').textContent=scFmt(dig(cost)+a)+' ₽'}
 $('vid').onclick=function(){hap('sel');vid=!vid;vidSync()};
 /* карточка «Видео к фотосессии» — не отдельный заказ: открывает популярный пакет с уже включённым видео */
@@ -710,7 +715,7 @@ function pickShoot(it){var v=it[0]===ADD,p=photoGroup();if(v&&p)it=p.items.filte
 openForm('Съёмка',it[0]+' · '+pcity,'shoot',it[1]);if(v){vid=true;vidSync()}}
 function openForm(k,ch,src,pr){vid=false;kind=k;choice=ch;from=src;cost=ch&&pr?pr+' ₽':'';$('fTitle').textContent=k;
 $('pk').hidden=!ch;$('pkText').textContent=ch+(cost?' · '+cost.replace(/ /g,'\u00a0'):'');$('pkLabel').textContent=k==='Съёмка'?'Выбран пакет':'Выбран формат';
-var site=k==='Сайт';$('siteInfo').hidden=!site;$('calcF').hidden=!site;if(site)pcInit();$('cityF').hidden=site||(k==='Съёмка'&&!!ch);$('dateF').hidden=site;
+var site=k==='Сайт';$('siteInfo').hidden=!site;$('calcF').hidden=!site;if(site)pcInit();$('cityF').hidden=site||!!ch;$('modeF').hidden=!(k==='Обучение'&&ch===LIVE);$('dateF').hidden=site||noDate();
 if(k==='Съёмка'&&src==='shoot'){city=pcity;selectCity()}
 
 
@@ -759,14 +764,17 @@ function openUrl(u){if(tg&&tg.openLink)tg.openLink(u);else window.open(u,'_blank
 var reelsBuilt=false;function buildReels(){if(reelsBuilt)return;reelsBuilt=true;var R=$('rl');[1,2,3].forEach(function(n){var d=el('div'),v=document.createElement('video');v.src='p/r'+n+'.mp4';v.poster='p/r'+n+'.jpg';v.preload='none';v.playsInline=true;v.setAttribute('playsinline','');v.loop=true;d.appendChild(v);d.appendChild(el('i'));d.onclick=function(){hap('sel');if(v.paused){Array.prototype.forEach.call(R.querySelectorAll('video'),function(o){if(o!==v){o.pause();o.parentNode.classList.remove('on')}});v.muted=false;var pr=v.play();if(pr&&pr.catch)pr.catch(function(){v.muted=true;v.play()});d.classList.add('on')}else{v.pause();d.classList.remove('on')}};R.appendChild(d)})}
 function stopReels(){Array.prototype.forEach.call(document.querySelectorAll('#rl video'),function(v){v.pause();v.parentNode.classList.remove('on')})}
 Array.prototype.forEach.call(document.querySelectorAll('.in-m'),function(b){b.onclick=function(){hap('sel');openUrl(b.dataset.u)}});
-function valid(){return kind==='Сайт'||!pick||!!$('date').value}
+/* курс проходят самостоятельно: город и дата не нужны */
+function noDate(){return kind==='Обучение'&&!!choice&&choice!==LIVE}
+function valid(){return kind==='Сайт'||noDate()||!pick||!!$('date').value}
 function check(){$('send').classList.toggle('off',!valid());if(valid())$('err').textContent=''}
 function explain(){var n=$('dateF');n.classList.add('bad');n.scrollIntoView({behavior:'smooth',block:'center'});$('err').textContent='Выберите дату или нажмите «Обсудим»';hap('err');n.classList.remove('shake');void n.offsetWidth;n.classList.add('shake')}
 function message(){if(kind==='Сайт')return'Здравствуйте, Антон! Хочу обсудить сайт.\n\n'+pcText();
 var o=[kind==='Обучение'?(choice?'Здравствуйте, Антон! Хочу записаться на обучение.':'Здравствуйте, Антон! Нужна консультация по обучению.'):'Здравствуйте, Антон! Хочу записаться на съёмку.'],p=choice.replace(/ · (Казань|Москва)$/,'');
 if(p)o.push((kind==='Съёмка'?'Пакет: ':'Формат: ')+p+(cost?(cost[0]==='+'?', ':' — ')+cost:''));
-if(vid){var va=addonPrice();o.push(ADD+': +'+scFmt(va)+' ₽','Итого: '+scFmt(dig(cost)+va)+' ₽')}
-o.push('Город: '+(city==='Другой'?'другой':city));o.push('Дата: '+(pick?dateText():'обсудим'));return o.join('\n')}
+var lr=kind==='Обучение'&&!!choice;if(lr&&choice===LIVE)o.push('Занятия: '+mode);
+if(vid){var va=addonPrice();o.push((lr?'Доп-модуль: '+DV+', +':ADD+': +')+scFmt(va)+' ₽','Итого: '+scFmt(dig(cost)+va)+' ₽')}
+if(!lr)o.push('Город: '+(city==='Другой'?'другой':city));if(!noDate())o.push('Дата: '+(pick?dateText():'обсудим'));return o.join('\n')}
 $('send').onclick=function(){if(!valid()){explain();return}hideKb();hap('medium');wasSent=false;submitOrder(message(),$('send'))};
 $('copyMsg').onclick=function(){hap('sel');copyText(lastText)};
 $('again').onclick=function(){hap('sel');if(wasSent&&$('copyMsg').hidden){$('dm').onclick();return}if(wasSent){copyText(lastText);tg.openTelegramLink('https://t.me/avanzato?text='+encodeURIComponent(lastText));return}openChat(lastText)};
@@ -871,7 +879,7 @@ function mergeCity(cityName,src){
   P.groups=next}
 function mergeLearn(L){
   if(!L||!ok(L.personal)||!ok(L.modular))return;
-  var a=known(LEARN,'Личный интенсив'),b=known(LEARN,'Модульный курс'),c=known(LEARN,'DaVinci Resolve 21 Photo Edit');
+  var a=known(LEARN,'Персональный интенсив'),b=known(LEARN,'Модульный курс'),c=known(LEARN,'DaVinci Resolve 21 Photo Edit');
   if(a)a[1]=fmt(L.personal);
   if(b){b[1]=fmt(L.modular);b[4]=ok(L.modularOld)&&L.modularOld>L.modular?fmt(L.modularOld):''}
   if(c&&ok(L.davinci))c[1]=fmt(L.davinci)}
