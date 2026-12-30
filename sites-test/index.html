@@ -713,7 +713,7 @@ window.AVZ={PC:PC,pcS:pcS,pcItem:pcItem,pcTotal:pcTotal,rub:rub,hap:hap,back:bac
 var siteLd=0;function openSite(){function ok(){if(view==='site'){AVZSites.open();AVZSites.vis(true)}}
 show('site');if(window.AVZSites){ok();return}if(siteLd)return;siteLd=1;$('siteBody').innerHTML='<p class="ab-l">Загружаю раздел…</p>';
 var s=document.createElement('script'),end=false,bad=function(){if(end)return;end=true;siteLd=0;s.remove();if(view==='site')openForm('Сайт','','home')},tm=setTimeout(bad,12000);
-s.src='sites-test/sites.js?v=36c58f69';s.onerror=function(){clearTimeout(tm);bad()};s.onload=function(){clearTimeout(tm);if(end)return;end=true;siteLd=0;if(window.AVZSites)ok();else if(view==='site')openForm('Сайт','','home')};document.head.appendChild(s)}
+s.src='sites-test/sites.js?v=acfbed6b';s.onerror=function(){clearTimeout(tm);bad()};s.onload=function(){clearTimeout(tm);if(end)return;end=true;siteLd=0;if(window.AVZSites)ok();else if(view==='site')openForm('Сайт','','home')};document.head.appendChild(s)}
 
 function today(){var n=new Date(Date.now()-new Date().getTimezoneOffset()*6e4);return n.toISOString().slice(0,10)}
 $('date').min=today();

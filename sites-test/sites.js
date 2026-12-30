@@ -21,7 +21,7 @@ var EX={landing:['yanapro','Лендинг: Яна Самойлова'],multi:['
 var IC={w:'<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18"/>',a:'<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/>',p:'<path d="M4 7h16M4 12h16M4 17h9"/>',d:'<path d="M12 3a6 6 0 0 0-6 6v4l-2 3h16l-2-3V9a6 6 0 0 0-6-6zM10 19.5h4"/>',h:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>',q:'<path d="M4 5h16v11H9l-5 4z"/>'};
 var FL={works:'Все',apps:'Все',faq:'Цена и сроки'},DM={svc:'Съёмка',city:'Казань',rows:[],busy:false},STS=['Новая','В работе','Съёмка назначена','Оплачено'];
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
-function pic(n,alt,eager){return '<span class="pic"><img src="'+IMG+n+'.webp" alt="'+esc(alt||'')+'" decoding="async"'+(eager?'':' loading="lazy"')+'></span>'}
+function pic(n,alt,eager){return '<span class="pic"><img src="'+IMG+n+'.webp?v=cb23aca9" alt="'+esc(alt||'')+'" decoding="async"'+(eager?'':' loading="lazy"')+'></span>'}
 function btn(cls,attr,html){return '<button type="button" class="'+cls+'" '+attr+'>'+html+'</button>'}
 function tile(i,t,s,g){return btn('hm','data-go="'+g+'"','<svg viewBox="0 0 24 24" aria-hidden="true">'+IC[i]+'</svg><span><b>'+t+'</b><small>'+s+'</small></span>')}
 function chips(L,k){return '<div class="chs">'+L.map(function(x){return btn(FL[k]===x?'on':'','data-f="'+x+'" aria-pressed="'+(FL[k]===x)+'"',x)}).join('')+'</div>'}
@@ -84,7 +84,7 @@ function re(){var x=body.querySelector('.chs'),l=x?x.scrollLeft:0;draw(null,1);x
 /* Кадр крупно: высота во весь экран, вбок листается пальцем */
 function shots(key){var p=key.split(':');return p[0]==='case'?work(p[1]).shots:D.apps[+p[1]].shots.map(function(s){return [s[0],s[1],s[1]]})}
 function zoom(key,i){var L=shots(key);if(!lb){lb=document.createElement('div');lb.id='slb';lb.onclick=click;document.body.appendChild(lb);document.body.style.overflow='hidden'}
-var n=L.length,s=L[i];lb.innerHTML='<div class="t"><span>'+(i+1)+' / '+n+'</span>'+btn('','data-x aria-label="Закрыть"','×')+'</div><div class="z"><img src="'+IMG+s[0]+'.webp" alt="'+esc(s[2])+'"></div><p>'+esc(s[1]||s[2])+'</p>'+(n>1?'<div class="n">'+btn('','data-z="'+key+':'+((i-1+n)%n)+'"','← Назад')+btn('','data-z="'+key+':'+((i+1)%n)+'"','Дальше →')+'</div>':'<div class="n"></div>');
+var n=L.length,s=L[i];lb.innerHTML='<div class="t"><span>'+(i+1)+' / '+n+'</span>'+btn('','data-x aria-label="Закрыть"','×')+'</div><div class="z"><img src="'+IMG+s[0]+'.webp?v=cb23aca9" alt="'+esc(s[2])+'"></div><p>'+esc(s[1]||s[2])+'</p>'+(n>1?'<div class="n">'+btn('','data-z="'+key+':'+((i-1+n)%n)+'"','← Назад')+btn('','data-z="'+key+':'+((i+1)%n)+'"','Дальше →')+'</div>':'<div class="n"></div>');
 var z=lb.querySelector('.z'),m=z.firstChild,c=function(){z.scrollLeft=(z.scrollWidth-z.clientWidth)/2};m.onload=c;if(m.complete)c()}
 function unzoom(){if(!lb)return false;lb.remove();lb=null;document.body.style.overflow='';return true}
 function click(e){var b=e.target.closest('button');if(!b)return;var d=b.dataset;
