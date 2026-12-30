@@ -451,7 +451,7 @@ main.enter>.rv,.rv,main.enter>.rvd{animation:none!important}
   <button type="button" class="hm" data-go="portfolio"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="m21 16-5-5-9 9"/></svg><span><b>Портфолио</b><small>Посмотреть работы</small></span></button>
   <button type="button" class="hm" data-go="shoot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.6"/></svg><span><b>Съёмка</b><small>Фото и видео · 2 города</small></span></button>
   <button type="button" class="hm" data-go="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v5c1.6 1.6 3.4 2.4 5.5 2.4s3.9-.8 5.5-2.4v-5M21.5 9v5"/></svg><span><b>Обучение</b><small>Персональный интенсив или курс</small></span></button>
-  <button type="button" class="hm" data-go="site"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M6.5 6.5h.01M9 6.5h.01"/></svg><span><b>Сайт</b><small>Разработка под ключ</small></span></button>
+  <button type="button" class="hm" data-go="site"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M6.5 6.5h.01M9 6.5h.01"/></svg><span><b>Сайты</b><small>Разработка под ключ</small></span></button>
   <button type="button" class="hm" data-go="presets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span><b>Пресеты</b><small>STREET · FILM · COMPLETE</small></span></button>
   </div>
   
@@ -515,6 +515,10 @@ main.enter>.rv,.rv,main.enter>.rvd{animation:none!important}
   <div id="lbody"></div>
   <button type="button" class="go2" id="learnAny">Нужна консультация</button>
 </main>
+<main id="site" hidden>
+  <div class="top"><button type="button" class="back">← Назад</button><span id="siteT">Сайты</span></div>
+  <div id="siteBody"></div>
+</main>
 <main id="form" hidden>
   <div class="top"><button type="button" class="back">← Назад</button><span id="fTitle">Заявка</span></div>
   <section class="in" id="siteInfo" hidden>
@@ -564,6 +568,7 @@ main.enter>.rv,.rv,main.enter>.rvd{animation:none!important}
   <button type="button" class="go2" id="copyMsg">Скопировать текст</button>
   <button type="button" class="go2" id="toHome">На главную</button>
 </main>
+<div id="sbar" hidden></div>
 <script>
 (function(){
 var DATA={"collections":[{"key":"street","name":"STREET","em":"14 + 14 LUT","desc":"Авторские настройки для городской съёмки: улицы, стрит, архитектура. LUT-файлы для видео входят в набор.","price":"2990","oldPrice":null,"img":"t/1aefd36c3d.jpg","featured":false},{"key":"film","name":"FILM","em":"12 + 12 LUT","desc":"Плёночная эстетика с зерном — аналоговый характер для цифровых снимков. LUT-файлы для видео входят в набор.","price":"2990","oldPrice":null,"img":"t/331fb32146.jpg","featured":false},{"key":"complete","name":"COMPLETE","em":"26 + 26 LUT","desc":"Полный комплект: STREET + FILM + 26 LUT-файлов для видео. Всё и сразу.","price":"4990","oldPrice":"5 998","img":"t/4ff37000a7.jpg","featured":true}],"presets":{"street":[{"name":"Cool Tones","desc":"Холодные тона для городской съёмки","img":"t/577744448c.jpg"},{"name":"Cool + Blue","desc":"С акцентом на синие оттенки","img":"t/02edcd22f5.jpg"},{"name":"Cool + Warm","desc":"Холодные тона с тёплым акцентом","img":"t/cw-new.jpg"},{"name":"Green Tone","desc":"Зелёная цветовая гармония","img":"t/2305ed4986.jpg"},{"name":"Green + Blue","desc":"Зелёный с голубым отливом","img":"t/d0dd443994.jpg"},{"name":"Green + Flat","desc":"Матовый зелёный финиш","img":"t/a23fc80fed.jpg"},{"name":"Warm Tones","desc":"Тёплые золотистые оттенки","img":"t/ae88260b77.jpg"},{"name":"Warm + Blue","desc":"Тёплые тона с голубым","img":"t/60718c7eba.jpg"},{"name":"Warm + Warm","desc":"Максимально тёплый лук","img":"t/df22b10b90.jpg"},{"name":"Mono Cool","desc":"Чёрно-белый в холодных оттенках","img":"t/535dddd88d.jpg"},{"name":"Mono Warm","desc":"Чёрно-белый в тёплых оттенках","img":"t/2f22bd1e44.jpg"},{"name":"Soft Light","desc":"Мягкий рассеянный свет","img":"t/5e5b964c28.jpg"},{"name":"Soho","desc":"Нью-йоркская эстетика","img":"t/27fa03ad94.jpg"},{"name":"Town","desc":"Атмосфера небольшого города","img":"t/8ea72ed5e8.jpg"}],"film":[{"name":"Film","desc":"Классическая плёночная эстетика","img":"t/331fb32146.jpg"},{"name":"Cool","desc":"Холодный плёночный лук","img":"t/2ada9bf806.jpg"},{"name":"Golden Hour","desc":"Золотой час в плёночном стиле","img":"t/8cb322292d.jpg"},{"name":"Landscape","desc":"Пейзажная плёночная коррекция","img":"t/704541ce81.jpg"},{"name":"Matte Cool","desc":"Матовый холодный финиш","img":"t/b2e1ac59ca.jpg"},{"name":"Neutral","desc":"Естественные нейтральные тона","img":"t/96befe67ac.jpg"},{"name":"Standard Matte","desc":"Стандартный матовый пресет","img":"t/12f4e97e93.jpg"},{"name":"Skin Tone","desc":"Акцент на естественный тон кожи","img":"t/80f91707a3.jpg"},{"name":"Standard","desc":"Базовый плёночный лук","img":"t/dd6945b0c5.jpg"},{"name":"Vibrant","desc":"Яркие насыщенные цвета","img":"t/3ebe01259a.jpg"},{"name":"Warm Volume","desc":"Тёплый объёмный контраст","img":"t/88c05bb030.jpg"},{"name":"Warm","desc":"Тёплый плёночный финиш","img":"t/ffe899a9bb.jpg"}]}};
@@ -584,12 +589,12 @@ function theme(){var d=tg&&tg.colorScheme==='dark';document.documentElement.clas
 if(tg){tg.ready();tg.expand();try{if(tg.requestFullscreen&&!tg.isFullscreen&&/^(ios|android)$/.test(tg.platform)&&tg.isVersionAtLeast&&tg.isVersionAtLeast('8.0'))tg.requestFullscreen()}catch(_){};theme();tg.onEvent('themeChanged',theme)}
 
 /* Экраны и кнопка «Назад» */
-var VIEWS=['home','portfolio','about','shoot','learn','form','presets','detail','done'];
+var VIEWS=['home','portfolio','about','shoot','learn','site','form','presets','detail','done'];
 var SEC={portfolio:1,shoot:1,learn:1},SEEN={};
 function secHit(v){try{if(!SEC[v]||SEEN[v]||!(tg&&tg.initData))return;SEEN[v]=1;var u='https://script.google.com/macros/s/AKfycbzH1dSXyxfRjGJsJAfABqtAFN88T7xGrTOwJ2wCMsIg6x66iT5sGYD-8Glys5nnuZ0KFg/exec?a=hit&e='+v;if(!(navigator.sendBeacon&&navigator.sendBeacon(u)))fetch(u,{method:'POST',mode:'no-cors',keepalive:true}).catch(function(){})}catch(_){}}
-function show(v){secHit(v);view=v;if(v!=='portfolio'&&typeof stopReels==='function')stopReels();VIEWS.forEach(function(i){var m=$(i);m.hidden=i!==v;m.classList.remove('first');m.classList.remove('enter');if(i===v){void m.offsetWidth;m.classList.add('enter')}});if(v!=='form')guard(false);window.scrollTo(0,0);if(tg&&tg.BackButton){if(v==='home'||v==='done'||v==='pay')tg.BackButton.hide();else tg.BackButton.show()}swipes(v==='home'||v==='done'||v==='pay')}
+function show(v){secHit(v);view=v;if(v!=='portfolio'&&typeof stopReels==='function')stopReels();VIEWS.forEach(function(i){var m=$(i);m.hidden=i!==v;m.classList.remove('first');m.classList.remove('enter');if(i===v){void m.offsetWidth;m.classList.add('enter')}});if(window.AVZSites)AVZSites.vis(v==='site');if(v!=='form')guard(false);window.scrollTo(0,0);if(tg&&tg.BackButton){if(v==='home'||v==='done'||v==='pay')tg.BackButton.hide();else tg.BackButton.show()}swipes(v==='home'||v==='done'||v==='pay')}
 var curSheet=null;
-function back(){hideKb();if(curSheet){curSheet();return}if(!$('lb').hidden){closeLb();return}if(view==='detail')ensureList(),show('presets');else if(view==='form')show(from);else show('home')}
+function back(){hideKb();if(curSheet){curSheet();return}if(!$('lb').hidden){closeLb();return}if(view==='site'&&window.AVZSites&&AVZSites.back())return;if(view==='detail')ensureList(),show('presets');else if(view==='form')show(from);else show('home')}
 if(tg&&tg.BackButton)tg.BackButton.onClick(back);
 /* Жест «назад»: свайп от левого края вправо — то же, что кнопка «Назад» Telegram */
 function edgeBack(can,cur,go){var sx=0,sy=0,act=false,lock=0,el=null,dx=0;
@@ -602,7 +607,7 @@ function edgeBack(can,cur,go){var sx=0,sy=0,act=false,lock=0,el=null,dx=0;
   document.addEventListener('touchend',end,{passive:true});document.addEventListener('touchcancel',function(){if(act&&lock===1)reset(true);act=false},{passive:true})}
 edgeBack(function(){return typeof view!=='undefined'&&view!=='home'&&view!=='done'&&view!=='pay'&&$('lb').hidden&&!document.querySelector('.sh')},function(){return $(view)},back);
 Array.prototype.forEach.call(document.querySelectorAll('.back'),function(b){b.onclick=back});
-Array.prototype.forEach.call(document.querySelectorAll('.hm'),function(b,i){b.style.animationDelay=(.85+i*.15)+'s';b.onclick=function(){hap('sel');var g=b.dataset.go;if(g==='portfolio'){renderPf();show('portfolio')}else if(g==='about')show('about');else if(g==='shoot'){renderShoot();show('shoot')}else if(g==='learn'){renderLearn();show('learn')}else if(g==='site')openForm('Сайт','','home');else ensureList(),show('presets')}});
+Array.prototype.forEach.call(document.querySelectorAll('.hm'),function(b,i){b.style.animationDelay=(.85+i*.15)+'s';b.onclick=function(){hap('sel');var g=b.dataset.go;if(g==='portfolio'){renderPf();show('portfolio')}else if(g==='about')show('about');else if(g==='shoot'){renderShoot();show('shoot')}else if(g==='learn'){renderLearn();show('learn')}else if(g==='site')openSite();else ensureList(),show('presets')}});
 
 
 /* Портфолио: лента кадров главной avanzato.ru (конфиг /avz-data). Лёгкие копии в p/gal/;
@@ -702,6 +707,12 @@ if(k==='Съёмка'&&src==='shoot'){city=pcity;selectCity()}
 
 vidSync();$('err').textContent='';check();show('form')}
 window.openForm=openForm;
+/* Раздел «Сайты» (30.12.2026) лежит в sites.js и грузится при первом открытии. Не загрузился — открывается прежний экран с калькулятором */
+window.AVZ={PC:PC,pcS:pcS,pcItem:pcItem,pcTotal:pcTotal,rub:rub,hap:hap,back:back,openUrl:openUrl,toShoot:toShoot,siteText:function(){return 'Здравствуйте, Антон! Хочу обсудить сайт.\n\n'+pcText()},submitOrder:function(t,b){wasSent=false;submitOrder(t,b)},write:function(){$('dm').onclick()}};
+var siteLd=0;function openSite(){function ok(){if(view==='site'){AVZSites.open();AVZSites.vis(true)}}
+show('site');if(window.AVZSites){ok();return}if(siteLd)return;siteLd=1;$('siteBody').innerHTML='<p class="ab-l">Загружаю раздел…</p>';
+var s=document.createElement('script'),end=false,bad=function(){if(end)return;end=true;siteLd=0;s.remove();if(view==='site')openForm('Сайт','','home')},tm=setTimeout(bad,12000);
+s.src='sites.js?v=85f52624';s.onerror=function(){clearTimeout(tm);bad()};s.onload=function(){clearTimeout(tm);if(end)return;end=true;siteLd=0;if(window.AVZSites)ok();else if(view==='site')openForm('Сайт','','home')};document.head.appendChild(s)}
 
 function today(){var n=new Date(Date.now()-new Date().getTimezoneOffset()*6e4);return n.toISOString().slice(0,10)}
 $('date').min=today();
@@ -836,7 +847,7 @@ if(sp==='portfolio')go(function(){renderPf();show('portfolio')});
 else if(sp==='about')go(function(){show('about')});
 else if(sp==='shoot')go(function(){renderShoot();show('shoot')});
 else if(sp==='learn')go(function(){renderLearn();show('learn')});
-else if(sp==='site')go(function(){openForm('Сайт','','home')});
+else if(sp==='site')go(openSite);
 else if(sp==='presets')go(function(){ensureList();show('presets')});
 else if(DATA&&DATA.collections){var c=null;DATA.collections.forEach(function(x){if(x.key===sp)c=x});if(c)go(function(){ensureList();openDetail(c)})}})();
 
@@ -906,7 +917,7 @@ function lift(){H.classList.add('lift')}
 if(it&&window.MutationObserver){var mo=new MutationObserver(function(){if(it.className==='off'){mo.disconnect();lift()}});mo.observe(it,{attributes:true,attributeFilter:['class']})}
 setTimeout(lift,1500);
 /* Глубина экранов — чтобы «назад» шёл слева */
-var D={home:0,done:0,portfolio:1,about:1,shoot:1,learn:1,presets:1,detail:2,form:2};
+var D={home:0,done:0,portfolio:1,about:1,shoot:1,learn:1,presets:1,site:1,detail:2,form:2};
 var EXP={pbody:1,plist:1,dbody:1,lbody:1},EXC={pfg:1,'ab-t':1,'ab-st':1,'ab-aw':1,lx:1};
 var RL=[],rq=0;
 function clr(){RL=[];[].forEach.call(document.querySelectorAll('.rv'),function(e){e.classList.remove('rv','rvi');e.style.removeProperty('--rd')})}
