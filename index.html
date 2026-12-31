@@ -528,7 +528,7 @@ main.enter>.rv,.rv,main.enter>.rvd{animation:none!important}
     <span class="b">Разработка под ключ</span>
     <h2 class="ab-h">Сайты и <em>CRM-системы</em></h2>
     <p class="ab-l">Делаю сайт целиком: дизайн, тексты, фото, SEO и домен. А если нужно больше — CRM-систему: заявки, клиенты и уведомления в Telegram в одном месте.</p>
-    <div class="ab-st"><div><b>от 55 000 ₽</b><span>Лендинг · 5–10 дней</span></div><div><b>от 75 000 ₽</b><span>Многостраничный · 2–4 недели</span></div></div>
+    <div class="ab-st"><div><b>от 65 000 ₽</b><span>Лендинг · 5–10 дней</span></div><div><b>от 95 000 ₽</b><span>Многостраничный · 2–4 недели</span></div></div>
     <div class="in-t"><span>Дизайн</span><span>Адаптив</span><span>SEO</span><span>Домен</span><span>Заявки в Telegram</span><span>CRM и админка</span></div>
     <button type="button" class="in-m" data-u="https://antonioavanzato.github.io/portfolio.html">Смотреть проекты →</button>
   </section>
@@ -675,10 +675,10 @@ $('learnAny').onclick=function(){openForm('Обучение','','learn')};
 var cityBox=$('cities');CITIES.forEach(function(x){var b=el('button',x===city?'on':'',x);b.type='button';b.onclick=function(){hap('sel');city=x;selectCity()};cityBox.appendChild(b)});
 function selectCity(){Array.prototype.forEach.call(cityBox.children,function(n){n.className=n.textContent===city?'on':''})}
 /* Калькулятор сайта — цены как на antonioavanzato.github.io/pricing.html (scripts/calc.js) */
-var PC={pkg:[['landing','Лендинг',55000,'Одна страница, 5–10 дней'],['multi','Многостраничный',75000,'Несколько разделов, 2–4 недели','Многостраничный сайт']],
-leads:[['','Не нужно',0,'Без формы заявки'],['tg','Форма + Telegram',12000,'Заявки приходят в мессенджер'],['crm','Система заявок',25000,'Telegram и личный кабинет','Система заявок с админкой']],
-tg:[['','Не нужно',0,'Только сайт'],['lite','Визитка в Telegram',45000,'Услуги, цены и заявка прямо в чате','Telegram-приложение: визитка'],['pro','С каталогом',90000,'Разделы, данные с сайта, два языка','Telegram-приложение с каталогом']],
-edu:[['','Не нужна',0,'Обычный сайт без курсов'],['1','Платформа для обучения',150000,'Курсы и уроки на вашем сайте']]};
+var PC={pkg:[['landing','Лендинг',65000,'Одна страница, 5–10 дней'],['multi','Многостраничный',95000,'Несколько разделов, 2–4 недели','Многостраничный сайт']],
+leads:[['','Не нужно',0,'Без формы заявки'],['tg','Форма + Telegram',15000,'Заявки приходят в мессенджер'],['crm','Система заявок',35000,'Telegram и личный кабинет','Система заявок с админкой']],
+tg:[['','Не нужно',0,'Только сайт'],['lite','Визитка в Telegram',55000,'Услуги, цены и заявка прямо в чате','Telegram-приложение: визитка'],['pro','С каталогом',120000,'Разделы, данные с сайта, два языка','Telegram-приложение с каталогом']],
+edu:[['','Не нужна',0,'Обычный сайт без курсов'],['1','Платформа для обучения',180000,'Курсы и уроки на вашем сайте']]};
 var pcS={pkg:'landing',leads:'',tg:'',edu:'',ph:0},pcReady=false;
 function rub(n){return String(n).replace(/\B(?=(\d{3})+$)/g,'\u00a0')+'\u00a0₽'}
 function pcItem(k){for(var i=0;i<PC[k].length;i++)if(PC[k][i][0]===pcS[k])return PC[k][i]}
@@ -718,7 +718,7 @@ window.AVZ={PC:PC,pcS:pcS,pcItem:pcItem,pcTotal:pcTotal,rub:rub,hap:hap,back:bac
 var siteLd=0;function openSite(){function ok(){if(view==='site'){AVZSites.open();AVZSites.vis(true)}}
 show('site');if(window.AVZSites){ok();return}if(siteLd)return;siteLd=1;$('siteBody').innerHTML='<p class="ab-l">Загружаю раздел…</p>';
 var s=document.createElement('script'),end=false,bad=function(){if(end)return;end=true;siteLd=0;s.remove();if(view==='site')openForm('Сайт','','home')},tm=setTimeout(bad,12000);
-s.src='sites.js?v=acfbed6b';s.onerror=function(){clearTimeout(tm);bad()};s.onload=function(){clearTimeout(tm);if(end)return;end=true;siteLd=0;if(window.AVZSites)ok();else if(view==='site')openForm('Сайт','','home')};document.head.appendChild(s)}
+s.src='sites.js?v=e0a1076a';s.onerror=function(){clearTimeout(tm);bad()};s.onload=function(){clearTimeout(tm);if(end)return;end=true;siteLd=0;if(window.AVZSites)ok();else if(view==='site')openForm('Сайт','','home')};document.head.appendChild(s)}
 
 function today(){var n=new Date(Date.now()-new Date().getTimezoneOffset()*6e4);return n.toISOString().slice(0,10)}
 $('date').min=today();
@@ -942,7 +942,7 @@ ms.forEach(function(m){mo2.observe(m,{attributes:true,attributeFilter:['class']}
 
 <script>/* прогрев разделов (31.12.2026) */
 (function(){var c=navigator.connection||{};if(c.saveData||/2g/.test(c.effectiveType||''))return;
-var L=['sites.js?v=acfbed6b', 'p/gal/54f660a9b8.webp', 'p/gal/31e3de6984.webp', 'p/gal/901d78d9b0.webp', 'p/gal/5104cba44d.jpg', 'p/por/dd8762a6f4.webp', 'p/por/542d579ee7.webp', 'p/pf/int-99f75ece3f.webp', 'p/pf/int-33140065fc.webp', 'p/ba/street-b-w.webp', 'p/ba/street-a-w.webp', 'p/ba/film-b-w.jpg', 'p/ba/film-a-w.webp', 'p/me.jpg', 'p/learn.webp', 'p/site/velaa_trips.webp?v=cb23aca9'],i=0;
+var L=['sites.js?v=e0a1076a', 'p/gal/54f660a9b8.webp', 'p/gal/31e3de6984.webp', 'p/gal/901d78d9b0.webp', 'p/gal/5104cba44d.jpg', 'p/por/dd8762a6f4.webp', 'p/por/542d579ee7.webp', 'p/pf/int-99f75ece3f.webp', 'p/pf/int-33140065fc.webp', 'p/ba/street-b-w.webp', 'p/ba/street-a-w.webp', 'p/ba/film-b-w.jpg', 'p/ba/film-a-w.webp', 'p/me.jpg', 'p/learn.webp', 'p/site/velaa_trips.webp?v=d9ddddc7'],i=0;
 function next(){if(i>=L.length)return;var u=L[i++];if(/\.js/.test(u)){fetch(u,{priority:'low'}).then(function(r){return r.blob()}).then(next,next);return}
 var m=new Image();try{m.fetchPriority='low'}catch(e){}m.onload=m.onerror=next;m.src=u}
 function go(){setTimeout(next,1800)}
